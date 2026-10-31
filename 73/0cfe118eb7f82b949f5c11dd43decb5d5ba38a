@@ -1,0 +1,18 @@
+README.md
+  h_df978c7f1343bf 23-26
+content.js
+  h_df978c7f1343bf 332-425
+manifest.json
+  h_df978c7f1343bf 4-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "730cfe118eb7f82b949f5c11dd43decb5d5ba38a",
+  "prompts": {},
+  "humans": {
+    "h_df978c7f1343bf": {
+      "author": "ofer-gitera <ofer@gitera.io>"
+    }
+  }
+}
