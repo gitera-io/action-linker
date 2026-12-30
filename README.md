@@ -3,6 +3,11 @@
 ## Overview
 This Chrome extension enhances the GitHub experience by adding clickable links to `uses:` references in GitHub Actions and Workflows within repositories. The script scans the workflow and action YAML references in text areas and inserts a button next to each reference, allowing users to quickly navigate to the corresponding file or repository.
 
+## Demo
+<video src="https://gitera.io/platform/action-link/action-linker.mp4" poster="https://gitera.io/platform/action-link/action-linker-poster.webp" title="Action Linker demo video" controls preload="metadata" playsinline width="100%"></video>
+
+[Watch the Action Linker demo video](https://gitera.io/platform/action-link/action-linker.mp4)
+
 ## Features
 - **Supports multiple formats:**
   - Remote workflow file: `org/repo/.github/workflows/file.yml@ref`
