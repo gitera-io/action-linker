@@ -1,0 +1,19 @@
+README.md
+  s_38cafa66601474::t_8a43f6eee01968 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2cde842392ce6e1c684acb2fae744a26c390e84f",
+  "prompts": {},
+  "sessions": {
+    "s_38cafa66601474": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "imminent-abstract",
+        "model": "unknown"
+      },
+      "human_author": "ofer-gitera <ofer@gitera.io>"
+    }
+  }
+}
